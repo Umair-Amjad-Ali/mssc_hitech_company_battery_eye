@@ -19,7 +19,7 @@ export default function Header() {
             </svg>
           </div>
           <div>
-            <span className="font-black text-lg tracking-tight text-brand-white">MSSC HITECH</span>
+            <span className="font-black text-lg tracking-tight text-brand-white">MSSC TECH</span>
             <span className="text-[9px] block font-bold text-slate-500 tracking-wider uppercase leading-none">Company</span>
           </div>
         </Link>
@@ -27,10 +27,10 @@ export default function Header() {
         {/* Desktop Menu - Tighter */}
         <nav className="hidden md:flex items-center gap-6 font-bold text-slate-300 text-xs">
           <a href="/#hero" className="hover:text-brand-primary transition-colors">Home</a>
-          <a href="/#app-showcase" className="hover:text-brand-primary transition-colors">App Showcase</a>
+          <a href="/#app-showcase" className="hover:text-brand-primary transition-colors">Product</a>
           <a href="/#features" className="hover:text-brand-primary transition-colors">Features</a>
-          <a href="/#verification" className="hover:text-brand-primary transition-colors bg-slate-900/40 px-2.5 py-1 rounded-md border border-slate-800/80">Review Directory</a>
-          <a href="/#about" className="hover:text-brand-primary transition-colors">About Us</a>
+          <a href="/#verification" className="hover:text-brand-primary transition-colors bg-slate-900/40 px-2.5 py-1 rounded-md border border-slate-800/80">Verification</a>
+          <a href="/#about" className="hover:text-brand-primary transition-colors">About</a>
           <Link href="/privacy" className="hover:text-brand-primary transition-colors">Privacy</Link>
           <Link href="/terms" className="hover:text-brand-primary transition-colors">Terms</Link>
         </nav>
@@ -91,7 +91,7 @@ export default function Header() {
                 onClick={() => setMobileMenuOpen(false)}
                 className="flex items-center justify-between font-semibold text-slate-200 hover:text-brand-primary py-2 px-3 rounded-xl hover:bg-white/3 transition-all duration-200"
               >
-                <span>App Showcase</span>
+                <span>Product</span>
                 <span className="text-slate-600">→</span>
               </a>
               <a
@@ -107,7 +107,7 @@ export default function Header() {
                 onClick={() => setMobileMenuOpen(false)}
                 className="flex items-center justify-between font-semibold text-slate-200 hover:text-brand-primary py-2 px-3 rounded-xl hover:bg-white/3 transition-all duration-200"
               >
-                <span>Review Directory</span>
+                <span>Verification</span>
                 <span className="text-slate-600">→</span>
               </a>
               <a
@@ -115,7 +115,7 @@ export default function Header() {
                 onClick={() => setMobileMenuOpen(false)}
                 className="flex items-center justify-between font-semibold text-slate-200 hover:text-brand-primary py-2 px-3 rounded-xl hover:bg-white/3 transition-all duration-200"
               >
-                <span>About Us</span>
+                <span>About</span>
                 <span className="text-slate-600">→</span>
               </a>
             </div>

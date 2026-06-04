@@ -27,18 +27,18 @@ export default function About() {
               </div>
 
               <h3 className="text-2xl font-bold text-white mb-1 tracking-tight">
-                MSSC Hitech
+                MSSC TECH
               </h3>
               <p className="text-brand-primary text-[10px] font-bold uppercase tracking-widest mb-4">
-                Est. 2026
+                Est. 2024
               </p>
 
               <div className="h-px w-full bg-white/5 my-4" />
 
               <p className="text-sm text-slate-400 leading-relaxed font-medium">
-                Delivering low-latency utility diagnostics, BLE controller
-                matching interfaces, and hardware safety layers across global
-                platforms.
+                Provides technology and logistics solutions, including, business
+                process optimization, and logistics support for businesses
+                seeking efficient and scalable technology-driven operations.
               </p>
             </div>
           </div>
@@ -50,12 +50,14 @@ export default function About() {
             </h2>
 
             <p className="text-sm text-slate-400 mb-6 leading-relaxed">
-              <strong className="text-slate-200">MSSC Hitech Company</strong>{" "}
-              specializes in smart hardware utilities and robust mobile tools.
-              Our flagship product, the{" "}
+              <strong className="text-slate-200">MSSC TECH Company</strong>{" "}
+              provides technology and logistics solutions, including, business
+              process optimization, and logistics support for businesses seeking
+              efficient and scalable technology-driven operations. Our flagship
+              product, the{" "}
               <strong className="text-slate-200">Battery Eye App</strong>,
-              empowers technicians and consumers to secure their mobile power
-              systems safely.
+              empowers businesses and field operators with secure diagnostics
+              and resource auditing.
             </p>
 
             {/* Simple, compact feature rows */}

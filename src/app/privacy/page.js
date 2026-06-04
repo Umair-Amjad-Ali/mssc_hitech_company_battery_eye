@@ -454,10 +454,10 @@ export default function PrivacyPolicy() {
                 of your Personal Data, you must contact your Company
                 Administrator directly or contact us at:{" "}
                 <a
-                  href="mailto:coo.sage.hitech@gmail.com"
+                  href="mailto:support@mssctech.com"
                   className="text-brand-primary hover:underline font-bold transition-all"
                 >
-                  coo.sage.hitech@gmail.com
+                  support@mssctech.com
                 </a>
                 .
               </p>
@@ -541,10 +541,10 @@ export default function PrivacyPolicy() {
               <div className="pt-1.5 text-xs">
                 <span className="text-slate-500 mr-2">By Email:</span>
                 <a
-                  href="mailto:coo.sage.hitech@gmail.com"
+                  href="mailto:support@mssctech.com"
                   className="text-brand-primary hover:underline font-bold transition-all"
                 >
-                  coo.sage.hitech@gmail.com
+                  support@mssctech.com
                 </a>
               </div>
             </div>

@@ -35,7 +35,7 @@ export default function AppShowcase() {
             </h2>
 
             <p className="text-slate-400 text-sm sm:text-base font-medium leading-relaxed max-w-xl mb-5">
-              Developed as <strong>MSSC Hitech Company&#39;s</strong> signature
+              Developed as <strong>MSSC TECH Company&#39;s</strong> signature
               platform utility, <strong>Battery Eye</strong> is a
               professional-grade fleet inventory and sale-capture solution. It
               empowers technicians and supervisors with secure user-roles,

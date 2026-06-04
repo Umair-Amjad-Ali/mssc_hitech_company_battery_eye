@@ -209,10 +209,10 @@ export default function TermsAndConditions() {
               <div className="pt-1.5 text-xs">
                 <span className="text-slate-500 mr-2">Email Support:</span>
                 <a
-                  href="mailto:coo.sage.hitech@gmail.com"
+                  href="mailto:support@mssctech.com"
                   className="text-brand-primary hover:underline font-bold transition-all"
                 >
-                  coo.sage.hitech@gmail.com
+                  support@mssctech.com
                 </a>
               </div>
             </div>

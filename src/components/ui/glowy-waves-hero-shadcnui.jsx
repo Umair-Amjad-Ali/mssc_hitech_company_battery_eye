@@ -7,11 +7,7 @@ import { Button } from "./button";
 
 const highlightPills = ["Admin approved", "QR scan sync", "Automated pricing"];
 
-const heroStats = [
-  { label: "Active Nodes", value: "10k+" },
-  { label: "Sync Accuracy", value: "99.8%" },
-  { label: "Sync speed", value: "Low-Latency" },
-];
+
 
 const containerVariants = {
   hidden: { opacity: 0, y: 15 },
@@ -277,12 +273,11 @@ export function GlowyWavesHero() {
             className="mx-auto mb-8 max-w-2xl text-xs sm:text-sm text-slate-400 font-semibold leading-relaxed"
           >
             <span className="font-bold text-slate-200">
-              MSSC Hitech Company
+              MSSC TECH Company
             </span>{" "}
-            delivers low-latency utility diagnostics, secure platform
-            interfaces, and advanced mobile systems co-designed with physical
-            hardware layers. We build corporate utility infrastructures trusted
-            by developers and network operations worldwide.
+            provides technology and logistics solutions, including, business process
+            optimization, and logistics support for businesses seeking efficient and
+            scalable technology-driven operations.
           </motion.p>
 
           {/* Buttons */}
@@ -335,26 +330,6 @@ export function GlowyWavesHero() {
             ))}
           </motion.ul>
 
-          {/* Horizontal stats directory */}
-          <motion.div
-            variants={statsVariants}
-            className="grid gap-4 rounded-xl border border-white/6 bg-slate-950/40 p-4 backdrop-blur-md sm:grid-cols-3 w-full max-w-2xl mx-auto shadow-card text-left font-mono"
-          >
-            {heroStats.map((stat) => (
-              <motion.div
-                key={stat.label}
-                variants={itemVariants}
-                className="space-y-0.5"
-              >
-                <div className="text-[9px] uppercase tracking-[0.2em] text-slate-500 font-sans font-bold">
-                  {stat.label}
-                </div>
-                <div className="text-xl font-bold text-brand-white">
-                  {stat.value}
-                </div>
-              </motion.div>
-            ))}
-          </motion.div>
         </motion.div>
       </div>
     </section>

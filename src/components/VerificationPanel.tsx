@@ -68,15 +68,10 @@ export default function VerificationPanel() {
       icon: MapPin,
       description: (
         <div className="flex items-start justify-between">
-          <div className="flex flex-col gap-1">
-            <span className="font-semibold text-brand-white">
-              {CORPORATE_INFO.addressPlaceholder}
-            </span>
-            <span className="text-[10px] text-slate-500">
-              {CORPORATE_INFO.addressOperatorNotice}
-            </span>
-          </div>
-          <CopyBtn field="address" value={CORPORATE_INFO.addressPlaceholder} />
+          <span className="font-semibold text-brand-white">
+            {CORPORATE_INFO.address}
+          </span>
+          <CopyBtn field="address" value={CORPORATE_INFO.address} />
         </div>
       ),
     },
@@ -85,15 +80,10 @@ export default function VerificationPanel() {
       icon: Phone,
       description: (
         <div className="flex items-start justify-between">
-          <div className="flex flex-col gap-1">
-            <span className="font-semibold text-brand-white">
-              {CORPORATE_INFO.phonePlaceholder}
-            </span>
-            <span className="text-[10px] text-slate-500">
-              {CORPORATE_INFO.phoneRegistryNotice}
-            </span>
-          </div>
-          <CopyBtn field="phone" value={CORPORATE_INFO.phonePlaceholder} />
+          <span className="font-semibold text-brand-white">
+            {CORPORATE_INFO.phone}
+          </span>
+          <CopyBtn field="phone" value={CORPORATE_INFO.phone} />
         </div>
       ),
     },
@@ -110,13 +100,14 @@ export default function VerificationPanel() {
       ),
     },
     {
-      title: "Domain Validation",
+      title: "D-U-N-S Registry",
       icon: Globe,
       description: (
-        <div className="flex items-center mt-1">
+        <div className="flex items-center justify-between mt-1">
           <span className="font-semibold text-brand-white">
-            {CORPORATE_INFO.domainValidation}
+            {CORPORATE_INFO.dunsNumber}
           </span>
+          <CopyBtn field="duns" value={CORPORATE_INFO.dunsNumber} />
         </div>
       ),
     },
@@ -152,9 +143,7 @@ export default function VerificationPanel() {
           </p>
         </div>
 
-        <div
-          className="grid grid-cols-1 divide-x divide-y divide-white/6 border border-white/6 bg-slate-950/40 backdrop-blur-sm sm:grid-cols-2 md:grid-cols-3 rounded-2xl overflow-hidden shadow-2xl"
-        >
+        <div className="grid grid-cols-1 divide-x divide-y divide-white/6 border border-white/6 bg-slate-950/40 backdrop-blur-sm sm:grid-cols-2 md:grid-cols-3 rounded-2xl overflow-hidden shadow-2xl">
           {features.map((feature, i) => (
             <FeatureCard key={i} feature={feature} />
           ))}

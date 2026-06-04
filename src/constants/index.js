@@ -1,4 +1,4 @@
-// Static Data Constants for MSSC Hitech Company Website
+// Static Data Constants for MSSC TECH Company Website
 
 export const SCREENSHOTS = [
   {
@@ -30,11 +30,6 @@ export const SCREENSHOTS = [
     src: "/images/batteryeye_6.jpg",
     title: "Stock Transfer Logging",
     desc: "Track outgoing and incoming battery stock transfers between warehouse hubs and service trucks."
-  },
-  {
-    src: "/images/batteryeye_7.jpg",
-    title: "BMS Bluetooth Linking",
-    desc: "Secure BLE terminal connecting to hardware BMS packs to verify cell voltages before delivery."
   },
   {
     src: "/images/batteryeye_8.jpg",
@@ -125,13 +120,14 @@ export const FEATURES = [
 ];
 
 export const CORPORATE_INFO = {
-  legalName: "MSSC Hitech Company",
-  supportEmail: "support@msschitechcompany.info",
-  addressPlaceholder: "[Official D-U-N-S Registered Corporate Address]",
-  addressOperatorNotice: "* Note to Operator: Overwrite this placeholder with your exact registered D-U-N-S physical address.",
-  phonePlaceholder: "[Official Phone Number]",
-  phoneRegistryNotice: "[Official Corporate Registry Phone - To be filled by user]",
+  legalName: "MSSC TECH Company",
+  supportEmail: "support@mssctech.com",
+  dunsNumber: "119494678",
+  address: "6942 Satsuma Dr Houston, TX 77041 . United States",
+  addressNotice: "* Official D-U-N-S Registered Corporate Address",
+  phone: "+13465442304",
+  phoneNotice: "* Official Corporate Registry Phone",
   registrantStatus: "Verified & Active",
-  domainValidation: "msschitechcompany.info",
-  copyright: "© 2026 MSSC Hitech Company. All rights reserved worldwide."
+  domainValidation: "mssctech.com",
+  copyright: "© 2026 MSSC TECH Company. All rights reserved worldwide."
 };

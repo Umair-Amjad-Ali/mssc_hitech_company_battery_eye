@@ -28,13 +28,8 @@ export default function Hero() {
           </span>
         </h1>
 
-        {/* Clean, Simple Subtitle */}
         <p className="text-xs sm:text-sm text-slate-400 font-semibold leading-relaxed max-w-xl mx-auto mb-8 animate-fade-in-up">
-          <strong>MSSC Hitech Company</strong> delivers low-latency utility
-          diagnostics, secure platform interfaces, and advanced mobile systems
-          co-designed with physical hardware layers. We build corporate utility
-          infrastructures trusted by developers and network operations
-          worldwide.
+          <strong>MSSC TECH Company</strong> provides technology and logistics solutions, including, business process optimization, and logistics support for businesses seeking efficient and scalable technology-driven operations.
         </p>
 
         {/* Simple Action Trigger */}
@@ -60,37 +55,10 @@ export default function Hero() {
             <div className="flex items-center gap-2 shrink-0">
               <span className="w-2 h-2 rounded-full bg-brand-primary animate-pulse"></span>
               <span className="font-bold text-brand-white">
-                MSSC HITECH CONSOLE
+                MSSC TECH CONSOLE
               </span>
             </div>
 
-            {/* Performance Parameters (Horizontal list) */}
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-slate-400 font-sans font-bold">
-              <div className="flex items-center gap-1.5">
-                <span className="text-slate-600 uppercase text-[8px]">
-                  Active Nodes
-                </span>
-                <span className="text-brand-white text-xs font-black">
-                  10k+
-                </span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <span className="text-slate-600 uppercase text-[8px]">
-                  Accuracy
-                </span>
-                <span className="text-brand-primary text-xs font-black">
-                  99.8%
-                </span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <span className="text-slate-600 uppercase text-[8px]">
-                  Sync status
-                </span>
-                <span className="text-brand-white text-xs font-black">
-                  ONLINE
-                </span>
-              </div>
-            </div>
 
             {/* Platform indicator */}
             <div className="text-[8px] uppercase tracking-wider font-bold text-slate-600 font-sans hidden sm:block">
