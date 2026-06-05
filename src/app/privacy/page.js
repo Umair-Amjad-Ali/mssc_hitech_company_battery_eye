@@ -7,19 +7,13 @@ import { ShieldCheck, Lock, Globe, Clock, HelpCircle, Eye } from "lucide-react";
 export default function PrivacyPolicy() {
   return (
     <div className="flex flex-col min-h-screen bg-[#060913] text-slate-350 antialiased relative selection:bg-brand-primary selection:text-white">
-      {/* Ambient background glows */}
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute top-[10%] left-[-10%] w-[500px] h-[500px] rounded-full bg-brand-primary/4 blur-[120px]" />
         <div className="absolute bottom-[20%] right-[-10%] w-[400px] h-[400px] rounded-full bg-blue-500/4 blur-[100px]" />
       </div>
-
-      {/* Global Header */}
       <Header />
-
-      {/* Main Content Area */}
       <main className="grow max-w-4xl mx-auto px-6 py-16 md:py-24 relative z-10 w-full">
         <div className="border border-white/6 bg-slate-950/40 backdrop-blur-md rounded-2xl p-6 sm:p-10 shadow-2xl space-y-8">
-          {/* Header Title Block */}
           <div className="border-b border-white/6 pb-6 space-y-3">
             <span className="inline-flex items-center gap-2 text-brand-primary font-bold text-[9px] uppercase tracking-[0.25em] bg-brand-primary/8 border border-brand-primary/20 px-3 py-1 rounded-md shadow-sm">
               <Eye className="w-3.5 h-3.5" />

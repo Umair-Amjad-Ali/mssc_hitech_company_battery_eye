@@ -10,57 +10,125 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-40 bg-[#060913]/85 backdrop-blur-md border-b border-slate-900/80 transition-all duration-300">
       <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-        
-        {/* Logo */}
-        <Link href="/#hero" className="flex items-center gap-2.5 hover:opacity-90 transition-opacity cursor-pointer">
+        <Link
+          href="/#hero"
+          className="flex items-center gap-2.5 hover:opacity-90 transition-opacity cursor-pointer"
+        >
           <div className="w-8 h-8 rounded-lg bg-brand-primary flex items-center justify-center text-brand-white shadow-lg shadow-brand-primary/20">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="2.5" stroke="currentColor" className="w-5 h-5">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              strokeWidth="2.5"
+              stroke="currentColor"
+              className="w-5 h-5"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"
+              />
             </svg>
           </div>
           <div>
-            <span className="font-black text-lg tracking-tight text-brand-white">MSSC TECH</span>
-            <span className="text-[9px] block font-bold text-slate-500 tracking-wider uppercase leading-none">Company</span>
+            <span className="font-black text-lg tracking-tight text-brand-white">
+              MSSC TECH
+            </span>
+            <span className="text-[9px] block font-bold text-slate-500 tracking-wider uppercase leading-none">
+              Company
+            </span>
           </div>
         </Link>
-
-        {/* Desktop Menu - Tighter */}
         <nav className="hidden md:flex items-center gap-6 font-bold text-slate-300 text-xs">
-          <a href="/#hero" className="hover:text-brand-primary transition-colors">Home</a>
-          <a href="/#app-showcase" className="hover:text-brand-primary transition-colors">Product</a>
-          <a href="/#features" className="hover:text-brand-primary transition-colors">Features</a>
-          <a href="/#verification" className="hover:text-brand-primary transition-colors bg-slate-900/40 px-2.5 py-1 rounded-md border border-slate-800/80">Verification</a>
-          <a href="/#about" className="hover:text-brand-primary transition-colors">About</a>
-          <Link href="/privacy" className="hover:text-brand-primary transition-colors">Privacy</Link>
-          <Link href="/terms" className="hover:text-brand-primary transition-colors">Terms</Link>
+          <a
+            href="/#hero"
+            className="hover:text-brand-primary transition-colors"
+          >
+            Home
+          </a>
+          <a
+            href="/#app-showcase"
+            className="hover:text-brand-primary transition-colors"
+          >
+            Product
+          </a>
+          <a
+            href="/#features"
+            className="hover:text-brand-primary transition-colors"
+          >
+            Features
+          </a>
+          <a
+            href="/#verification"
+            className="hover:text-brand-primary transition-colors bg-slate-900/40 px-2.5 py-1 rounded-md border border-slate-800/80"
+          >
+            Verification
+          </a>
+          <a
+            href="/#about"
+            className="hover:text-brand-primary transition-colors"
+          >
+            About
+          </a>
+          <Link
+            href="/privacy"
+            className="hover:text-brand-primary transition-colors"
+          >
+            Privacy
+          </Link>
+          <Link
+            href="/terms"
+            className="hover:text-brand-primary transition-colors"
+          >
+            Terms
+          </Link>
         </nav>
-
-        {/* Action Button - Compact */}
         <div className="hidden md:flex">
-          <a href="/#app-showcase" className="inline-flex items-center justify-center px-4 py-1.5 rounded-lg bg-brand-primary hover:bg-brand-grad-1 text-brand-white font-bold text-xs shadow-md shadow-brand-primary/20 hover:shadow-brand-primary/40 transition-all duration-200 cursor-pointer">
+          <a
+            href="/#app-showcase"
+            className="inline-flex items-center justify-center px-4 py-1.5 rounded-lg bg-brand-primary hover:bg-brand-grad-1 text-brand-white font-bold text-xs shadow-md shadow-brand-primary/20 hover:shadow-brand-primary/40 transition-all duration-200 cursor-pointer"
+          >
             Download App
           </a>
         </div>
-
-        {/* Mobile Menu Button */}
-        <button 
+        <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           className="md:hidden p-1.5 text-slate-300 hover:text-brand-primary focus:outline-none"
           aria-label="Toggle Menu"
         >
           {mobileMenuOpen ? (
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor" className="w-5 h-5">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              strokeWidth="2"
+              stroke="currentColor"
+              className="w-5 h-5"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M6 18L18 6M6 6l12 12"
+              />
             </svg>
           ) : (
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor" className="w-5 h-5">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              strokeWidth="2"
+              stroke="currentColor"
+              className="w-5 h-5"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+              />
             </svg>
           )}
         </button>
       </div>
-
-      {/* Mobile Dropdown */}
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
@@ -70,7 +138,6 @@ export default function Header() {
             transition={{ duration: 0.2, ease: "easeOut" }}
             className="absolute top-16 left-4 right-4 md:hidden bg-slate-950/95 backdrop-blur-xl border border-white/10 rounded-2xl py-5 px-6 flex flex-col gap-4 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.9)] z-50 overflow-hidden"
           >
-            {/* Background glowing gradient highlights inside mobile menu */}
             <div className="absolute -top-10 -right-10 w-24 h-24 rounded-full bg-brand-primary/10 blur-xl pointer-events-none" />
             <div className="absolute -bottom-10 -left-10 w-24 h-24 rounded-full bg-blue-500/10 blur-xl pointer-events-none" />
 

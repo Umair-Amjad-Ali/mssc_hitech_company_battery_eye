@@ -152,17 +152,13 @@ export default function AppShowcase() {
                 </div>
               </div>
             </div>
-
-            {/* Premium Download Badges Section */}
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 w-full">
-              {/* Apple Store Badge - Live Link */}
               <a
                 href="https://apps.apple.com/pk/app/battery-eye-app/id6757906597"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group relative inline-flex items-center justify-center gap-3 px-5 py-3 bg-white text-black rounded-2xl hover:scale-[1.02] sm:hover:scale-105 transition-all duration-300 w-full sm:w-auto overflow-hidden shadow-[0_0_20px_rgba(255,255,255,0.15)] hover:shadow-[0_0_30px_rgba(255,255,255,0.3)]"
               >
-                {/* Subtle shine effect on hover */}
                 <div className="absolute inset-0 -translate-x-full group-hover:animate-[shimmer_1.5s_infinite] bg-linear-to-r from-transparent via-black/10 to-transparent skew-x-12 z-0"></div>
 
                 <svg
@@ -182,12 +178,10 @@ export default function AppShowcase() {
                 </div>
               </a>
 
-              {/* Google Play Badge - In Review State */}
               <div
                 className="relative inline-flex items-center justify-center gap-3 px-5 py-3 bg-slate-900/60 border border-slate-700/50 text-slate-400 rounded-2xl cursor-not-allowed backdrop-blur-md w-full sm:w-auto overflow-hidden shadow-inner"
                 title="Application is currently under review by Google Play"
               >
-                {/* Diagonal processing lines */}
                 <div className="absolute inset-0 bg-[repeating-linear-gradient(45deg,transparent,transparent_10px,rgba(255,255,255,0.03)_10px,rgba(255,255,255,0.03)_20px)] opacity-50 z-0"></div>
 
                 <svg

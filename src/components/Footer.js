@@ -8,7 +8,6 @@ export default function Footer() {
     <footer className="bg-[#04070F] text-slate-400 py-10 border-t border-slate-900 relative z-10 text-xs">
       <div className="max-w-6xl mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 mb-8">
-          {/* Branding Column */}
           <div className="md:col-span-5 flex flex-col gap-3.5">
             <div className="flex items-center gap-2.5">
               <div className="w-8 h-8 rounded-lg bg-brand-primary flex items-center justify-center text-brand-white shadow-lg shadow-brand-primary/20">
@@ -44,7 +43,6 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Links Columns */}
           <div className="md:col-span-3">
             <h4 className="text-brand-white text-xs uppercase font-extrabold tracking-widest mb-3">
               Navigations
@@ -111,8 +109,6 @@ export default function Footer() {
         </div>
 
         <hr className="border-slate-900 my-6" />
-
-        {/* Copyright line */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3 text-[10px] font-bold text-slate-500">
           <span>{CORPORATE_INFO.copyright}</span>
           <span>Support Mail: {CORPORATE_INFO.supportEmail}</span>

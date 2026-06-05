@@ -6,12 +6,10 @@ export default function Hero() {
       id="hero"
       className="relative z-10 pt-16 pb-16 md:pt-20 md:pb-20 bg-[#060913] border-b border-slate-900/80 overflow-hidden"
     >
-      {/* Background Grids and Soft Glowing Radial Orbs */}
       <div className="absolute inset-0 cyber-grid opacity-20 z-0"></div>
       <div className="absolute top-[-150px] left-1/2 transform -translate-x-1/2 w-[600px] h-[600px] rounded-full glow-orb-primary opacity-45 z-0"></div>
 
       <div className="max-w-4xl mx-auto px-6 text-center relative z-10">
-        {/* Compliance Tag */}
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-slate-900/90 border border-slate-800 text-brand-primary font-bold text-[9px] uppercase tracking-wider mb-6 shadow-md shadow-brand-primary/10">
           <span className="flex h-1.5 w-1.5 relative">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-primary opacity-75"></span>
@@ -29,10 +27,11 @@ export default function Hero() {
         </h1>
 
         <p className="text-xs sm:text-sm text-slate-400 font-semibold leading-relaxed max-w-xl mx-auto mb-8 animate-fade-in-up">
-          <strong>MSSC TECH Company</strong> provides technology and logistics solutions, including, business process optimization, and logistics support for businesses seeking efficient and scalable technology-driven operations.
+          <strong>MSSC TECH Company</strong> provides technology and logistics
+          solutions, including, business process optimization, and logistics
+          support for businesses seeking efficient and scalable
+          technology-driven operations.
         </p>
-
-        {/* Simple Action Trigger */}
         <div className="flex justify-center gap-4 mb-12 animate-fade-in-up">
           <a
             href="#verification"
@@ -47,20 +46,14 @@ export default function Hero() {
             Discover Battery Eye App
           </a>
         </div>
-
-        {/* Unique, Simple, but Highly Attractive Horizontal Corporate Console (Bespoke Look) */}
         <div className="w-full max-w-2xl mx-auto bg-slate-950/40 rounded-xl p-4.5 border border-white/6 shadow-card backdrop-blur-md hover:border-brand-primary/30 transition-all duration-300 animate-float text-left font-mono text-[9px] text-slate-400">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            {/* System Status Node */}
             <div className="flex items-center gap-2 shrink-0">
               <span className="w-2 h-2 rounded-full bg-brand-primary animate-pulse"></span>
               <span className="font-bold text-brand-white">
                 MSSC TECH CONSOLE
               </span>
             </div>
-
-
-            {/* Platform indicator */}
             <div className="text-[8px] uppercase tracking-wider font-bold text-slate-600 font-sans hidden sm:block">
               NODE SECURE
             </div>

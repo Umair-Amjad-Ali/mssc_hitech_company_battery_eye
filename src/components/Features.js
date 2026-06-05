@@ -64,8 +64,6 @@ export default function Features() {
                 </p>
               </CardContent>
             </Card>
-
-            {/* ── Card 2: QR Scanning ── */}
             <Card className="relative col-span-full overflow-hidden sm:col-span-3 lg:col-span-2 group hover:border-brand-primary/30 transition-all duration-300">
               <CardContent className="pt-6">
                 <div className="relative mx-auto flex aspect-square size-32 rounded-full border border-white/10 before:absolute before:-inset-2 before:rounded-full before:border before:border-white/5">
@@ -182,8 +180,6 @@ export default function Features() {
                 </div>
               </CardContent>
             </Card>
-
-            {/* ── Card 4: RBAC (wide card with chart) ── */}
             <Card className="relative col-span-full overflow-hidden lg:col-span-3 group hover:border-brand-primary/30 transition-all duration-300">
               <CardContent className="grid pt-6 sm:grid-cols-2">
                 <div className="relative z-10 flex flex-col justify-between space-y-12 lg:space-y-6">
@@ -248,8 +244,6 @@ export default function Features() {
                 </div>
               </CardContent>
             </Card>
-
-            {/* ── Card 5: Stock Transfers (wide card with user avatars) ── */}
             <Card className="relative col-span-full overflow-hidden lg:col-span-3 group hover:border-brand-primary/30 transition-all duration-300">
               <CardContent className="grid h-full pt-6 sm:grid-cols-2">
                 <div className="relative z-10 flex flex-col justify-between space-y-12 lg:space-y-6">
@@ -271,7 +265,6 @@ export default function Features() {
                 </div>
                 <div className="relative mt-6 before:absolute before:inset-0 before:mx-auto before:w-px before:bg-white/6 sm:-my-6 sm:-mr-6">
                   <div className="relative flex h-full flex-col justify-center space-y-6 py-6">
-                    {/* Transfer flow visualization */}
                     <div className="relative flex w-[calc(50%+0.875rem)] items-center justify-end gap-2">
                       <span className="block h-fit rounded-md border border-white/6 bg-slate-900/60 px-2 py-1 text-[10px] font-bold text-slate-300 shadow-sm">
                         Warehouse Hub
@@ -302,8 +295,6 @@ export default function Features() {
             </Card>
           </div>
         </div>
-
-        {/* Bottom Row: 4 standard feature cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-3">
           {[
             {
