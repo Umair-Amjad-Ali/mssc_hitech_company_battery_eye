@@ -11,28 +11,14 @@ import Footer from "../components/Footer";
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen bg-[#060913] text-slate-400 antialiased relative selection:bg-brand-primary selection:text-white">
-      {/* Top Background Orbs */}
+      {/* Background */}
       <div className="absolute top-[-200px] left-[-200px] w-[600px] h-[600px] rounded-full glow-orb-primary opacity-20 z-0"></div>
-
-      {/* Navigation Header */}
       <Header />
-
-      {/* Hero Section - Premium Reactive Canvas Waves & Corporate Focus */}
       <GlowyWavesHero />
-
-      {/* Dedicated Battery Eye Product Showcase (Mockup, Carousel, Specs, and Downloads) */}
       <AppShowcase />
-
-      {/* App Capabilities & Features grid */}
       <Features />
-
-      {/* D-U-N-S Organization Review Board */}
       <VerificationPanel />
-
-      {/* Corporate DNA & Profile */}
       <About />
-
-      {/* Footer */}
       <Footer />
     </div>
   );
