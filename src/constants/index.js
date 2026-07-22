@@ -1,5 +1,11 @@
 // Static Data Constants for MSSC TECH Company Website
 
+export const APP_LINKS = {
+  appStore: "https://apps.apple.com/pk/app/battery-eye-app/id6757906597",
+  playStore: "https://play.google.com/store/apps/details?id=com.enigmanex.battery_eye",
+  adminPanel: "https://admin.mssctech.com/",
+};
+
 export const SCREENSHOTS = [
   {
     src: "/images/batteryeye_1.jpg",

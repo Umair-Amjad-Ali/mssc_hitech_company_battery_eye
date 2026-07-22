@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
+import { APP_LINKS } from "../constants";
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -85,10 +86,26 @@ export default function Header() {
         </nav>
         <div className="hidden md:flex">
           <a
-            href="/#app-showcase"
-            className="inline-flex items-center justify-center px-4 py-1.5 rounded-lg bg-brand-primary hover:bg-brand-grad-1 text-brand-white font-bold text-xs shadow-md shadow-brand-primary/20 hover:shadow-brand-primary/40 transition-all duration-200 cursor-pointer"
+            href={APP_LINKS.adminPanel}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-1.5 px-4 py-1.5 rounded-lg bg-brand-primary hover:bg-brand-grad-1 text-brand-white font-bold text-xs shadow-md shadow-brand-primary/20 hover:shadow-brand-primary/40 transition-all duration-200 cursor-pointer"
           >
-            Download App
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              strokeWidth="2"
+              stroke="currentColor"
+              className="w-3.5 h-3.5"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M15.75 9V5.25A2.25 2.25 0 0013.5 3h-3a2.25 2.25 0 00-2.25 2.25V9m12 0a2.25 2.25 0 00-2.25-2.25H6.75A2.25 2.25 0 004.5 9v9.75A2.25 2.25 0 006.75 21h10.5a2.25 2.25 0 002.25-2.25V9z"
+              />
+            </svg>
+            Login
           </a>
         </div>
         <button
@@ -210,11 +227,27 @@ export default function Header() {
             </div>
 
             <a
-              href="/#app-showcase"
+              href={APP_LINKS.adminPanel}
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => setMobileMenuOpen(false)}
-              className="relative overflow-hidden z-10 inline-flex items-center justify-center py-2.5 rounded-xl bg-brand-primary hover:bg-brand-grad-1 text-brand-white font-bold text-center text-xs shadow-lg shadow-brand-primary/20 transition-all duration-200 cursor-pointer mt-1"
+              className="relative overflow-hidden z-10 inline-flex items-center justify-center gap-2 py-2.5 rounded-xl bg-brand-primary hover:bg-brand-grad-1 text-brand-white font-bold text-center text-xs shadow-lg shadow-brand-primary/20 transition-all duration-200 cursor-pointer mt-1"
             >
-              Download Battery Eye App
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                strokeWidth="2"
+                stroke="currentColor"
+                className="w-4 h-4"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M15.75 9V5.25A2.25 2.25 0 0013.5 3h-3a2.25 2.25 0 00-2.25 2.25V9m12 0a2.25 2.25 0 00-2.25-2.25H6.75A2.25 2.25 0 004.5 9v9.75A2.25 2.25 0 006.75 21h10.5a2.25 2.25 0 002.25-2.25V9z"
+                />
+              </svg>
+              Login to Admin Portal
             </a>
           </motion.div>
         )}

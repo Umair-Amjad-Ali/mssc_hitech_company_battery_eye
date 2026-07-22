@@ -1,6 +1,7 @@
 "use client";
 
 import PhoneShowcase from "./PhoneShowcase";
+import { APP_LINKS } from "../constants";
 
 export default function AppShowcase() {
   return (
@@ -154,7 +155,7 @@ export default function AppShowcase() {
             </div>
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 w-full">
               <a
-                href="https://apps.apple.com/pk/app/battery-eye-app/id6757906597"
+                href={APP_LINKS.appStore}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group relative inline-flex items-center justify-center gap-3 px-5 py-3 bg-white text-black rounded-2xl hover:scale-[1.02] sm:hover:scale-105 transition-all duration-300 w-full sm:w-auto overflow-hidden shadow-[0_0_20px_rgba(255,255,255,0.15)] hover:shadow-[0_0_30px_rgba(255,255,255,0.3)]"
@@ -178,29 +179,45 @@ export default function AppShowcase() {
                 </div>
               </a>
 
-              <div
-                className="relative inline-flex items-center justify-center gap-3 px-5 py-3 bg-slate-900/60 border border-slate-700/50 text-slate-400 rounded-2xl cursor-not-allowed backdrop-blur-md w-full sm:w-auto overflow-hidden shadow-inner"
-                title="Application is currently under review by Google Play"
+              <a
+                href={APP_LINKS.playStore}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative inline-flex items-center justify-center gap-3 px-5 py-3 bg-slate-900 border border-slate-700/80 text-white rounded-2xl hover:scale-[1.02] sm:hover:scale-105 hover:bg-slate-850 hover:border-slate-600 transition-all duration-300 w-full sm:w-auto overflow-hidden shadow-[0_0_20px_rgba(0,0,0,0.4)] hover:shadow-[0_0_30px_rgba(69,115,209,0.25)]"
               >
-                <div className="absolute inset-0 bg-[repeating-linear-gradient(45deg,transparent,transparent_10px,rgba(255,255,255,0.03)_10px,rgba(255,255,255,0.03)_20px)] opacity-50 z-0"></div>
+                <div className="absolute inset-0 -translate-x-full group-hover:animate-[shimmer_1.5s_infinite] bg-linear-to-r from-transparent via-white/10 to-transparent skew-x-12 z-0"></div>
 
                 <svg
                   viewBox="0 0 24 24"
-                  className="w-6 h-6 fill-current relative z-10 opacity-50 shrink-0"
+                  className="w-6 h-6 relative z-10 shrink-0"
                   xmlns="http://www.w3.org/2000/svg"
                 >
-                  <path d="M5,3H19A2,2 0 0,1 21,5V19A2,2 0 0,1 19,21H5A2,2 0 0,1 3,19V5A2,2 0 0,1 5,3M17.5,12L8,6.5V17.5L17.5,12Z" />
+                  <path
+                    fill="#4285F4"
+                    d="M3.609 1.814L13.792 12 3.61 22.186a2.373 2.373 0 0 1-.61-1.631V3.445c0-.629.23-1.206.609-1.631z"
+                  />
+                  <path
+                    fill="#34A853"
+                    d="M17.18 8.613l-3.388 3.387 3.388 3.387 3.856-2.193c.87-.495.87-1.896 0-2.391l-3.856-2.19z"
+                  />
+                  <path
+                    fill="#EA4335"
+                    d="M3.609 1.814L13.792 12l3.388-3.387L6.009.68C5.228.236 4.314.492 3.609 1.814z"
+                  />
+                  <path
+                    fill="#FBBC04"
+                    d="M3.609 22.186C4.314 23.508 5.228 23.764 6.009 23.32l11.171-6.353-3.388-3.387L3.609 22.186z"
+                  />
                 </svg>
                 <div className="text-left leading-tight relative z-10">
-                  <span className="text-[9px] text-amber-500 flex items-center gap-1.5 font-bold uppercase tracking-wider drop-shadow-md">
-                    <span className="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
-                    In Review
+                  <span className="text-[9px] text-slate-400 block font-bold uppercase tracking-wider">
+                    GET IT ON
                   </span>
-                  <span className="text-base font-bold tracking-tight opacity-70">
+                  <span className="text-base font-black tracking-tight text-white">
                     Google Play
                   </span>
                 </div>
-              </div>
+              </a>
             </div>
           </div>
         </div>
