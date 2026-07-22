@@ -436,7 +436,7 @@ export default function PrivacyPolicy() {
                 Delete Your Personal Data
               </h2>
               <p className="text-slate-400 font-semibold">
-                This Application is an internal enterprise tool designed for
+                This Application is an enterprise tool designed for
                 employees and authorized personnel. Users cannot create their
                 own accounts; all accounts and login credentials are provided
                 and centrally managed by the Company Administrator.
